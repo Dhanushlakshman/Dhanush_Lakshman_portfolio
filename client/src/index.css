@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(240, 10%, 3.9%);
+  --muted: hsl(240, 4.8%, 95.9%);
+  --muted-foreground: hsl(240, 3.8%, 46.1%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(240, 10%, 3.9%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(240, 10%, 3.9%);
+  --border: hsl(240, 5.9%, 90%);
+  --input: hsl(240, 5.9%, 90%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(0, 0%, 98%);
+  --secondary: hsl(240, 4.8%, 95.9%);
+  --secondary-foreground: hsl(240, 5.9%, 10%);
+  --accent: hsl(240, 4.8%, 95.9%);
+  --accent-foreground: hsl(240, 5.9%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 5.9%, 10%);
+  --radius: 0.5rem;
+  
+  /* Custom portfolio colors */
+  --tech-primary: hsl(207, 90%, 54%);
+  --tech-secondary: hsl(185, 84%, 43%);
+  --tech-accent: hsl(158, 64%, 52%);
+  --tech-warning: hsl(43, 96%, 56%);
+  --dark-bg: hsl(225, 39%, 9%);
+  --dark-light: hsl(225, 25%, 15%);
+  --dark-medium: hsl(225, 16%, 21%);
+}
+
+.dark {
+  --background: hsl(225, 39%, 9%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(225, 25%, 15%);
+  --muted-foreground: hsl(215, 20.2%, 65.1%);
+  --popover: hsl(225, 39%, 9%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(225, 25%, 15%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(225, 16%, 21%);
+  --input: hsl(225, 16%, 21%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(0, 0%, 98%);
+  --secondary: hsl(225, 25%, 15%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(225, 25%, 15%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(215, 20.2%, 65.1%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  .dark {
+    @apply bg-slate-900 text-slate-100;
+  }
+}
+
+@layer components {
+  .tech-primary {
+    @apply text-blue-400;
+  }
+  
+  .tech-secondary {
+    @apply text-cyan-400;
+  }
+  
+  .tech-accent {
+    @apply text-emerald-400;
+  }
+  
+  .tech-warning {
+    @apply text-amber-400;
+  }
+  
+  .bg-dark {
+    background-color: hsl(225, 39%, 9%);
+  }
+  
+  .bg-dark-light {
+    background-color: hsl(225, 25%, 15%);
+  }
+  
+  .bg-dark-medium {
+    background-color: hsl(225, 16%, 21%);
+  }
+  
+  .border-dark-medium {
+    border-color: hsl(225, 16%, 21%);
+  }
+  
+  .typewriter {
+    overflow: hidden;
+    border-right: 2px solid hsl(207, 90%, 54%);
+    white-space: nowrap;
+    animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+  }
+  
+  @keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+  }
+  
+  @keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: hsl(207, 90%, 54%); }
+  }
+  
+  .float-animation {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  
+  .fade-in-up {
+    animation: fadeInUp 0.8s ease-out;
+  }
+  
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
