@@ -1,0 +1,112 @@
+🌟 DHANUSH LAKSHMAN — PORTFOLIO CONTENT
+🏠 Home Section
+Heading:
+👋 Hi, I'm Dhanush Lakshman
+
+Subheading:
+AI Developer • Real Estate Automator • Full Stack Builder
+
+Intro Line:
+I design and build intelligent systems that automate, solve, and scale — from real estate to career guidance platforms.
+
+Call to Action:
+Let's explore how AI can work for you.
+
+👤 About Me
+I'm a passionate AI and full-stack developer, working at DigiDARA Technologies, where I focus on bringing automation and intelligence into real-world applications.
+
+With hands-on experience in LLM tools, agentic AI, RAG pipelines, and full-stack web development, I build systems that aren't just smart — they're self-driven.
+
+My journey started with Excel dashboards and ended up building AI agents using LangChain and MySQL. Whether it's building a career assistant for students or automating real estate lead flows, I believe in creating practical, impactful, and scalable AI tools.
+
+🎓 Education
+Bachelor’s Degree – [Your College Name]
+Focused on Data Science, AI, and Software Engineering.
+
+Certifications:
+
+Generative AI by LinkedIn
+
+Excel & Power BI Analytics
+
+AI Toolkits for Medical and Business Use
+
+💼 Projects
+🔹 CareerMate AI Agent
+An AI-powered career guidance platform for students and alumni. Features include job matching, resume upload, group-based chats, and autonomous agent responses — built with LangChain, Streamlit, and MySQL.
+
+🔹 Real Estate Automation Bot
+Agentic chatbot for automating property lead generation, follow-ups via email, and PDF document retrieval — powered by LLaMA 3.2 Vision, Pinecone, Gmail API.
+
+🔹 Excel + Power BI Workshop
+Led hands-on workshops covering formulas like AVERAGEIFS, IFERROR, and dashboards for college departments and students.
+
+🔹 CodeX AI Dev Assistant
+Flask-based app with code generation, debugging, and explanation for 5+ programming languages using phi-4-mini via Ollama API.
+
+🔹 Department Event Portal (Mini Project)
+Flask + MySQL web app where students can register for department events. Includes event creation, login, and data tracking.
+
+💡 Skills
+💻 Technical
+Languages: Python, JavaScript, HTML, CSS, SQL
+
+Web: Flask, Streamlit, FastAPI, Replit, Bootstrap
+
+Frontend: Responsive UI, Typewriter Effect, DOM Scripting
+
+Backend: REST API, Route Handling, CRUD, Authentication
+
+🤖 AI / ML / LLM
+LLMs: LLaMA 3.2 Vision, Mistral 7B, Phi-4-mini
+
+Frameworks: LangChain, Hugging Face Transformers
+
+RAG Setup: LangChain + ChromaDB Pipeline
+
+Vision Models: Image understanding with LLaMA Vision
+
+Chatbot Dev: Multi-language, context-aware agents
+
+📊 Data & Analytics
+Excel: VLOOKUP, AVERAGEIFS, SUBSTITUTE, TRIM
+
+Power BI: Sales and sentiment dashboards
+
+Python: Pandas, NumPy, Matplotlib
+
+SQL: MySQL DB schema design, query building
+
+⚙️ Automation & Integration
+Google Sheets + Gmail API: Automated email follow-ups
+
+Email Bots: SMTP handling with Flask-Mail
+
+Resume Analysis Bots: File parsing, AI suggestions
+
+Contact Forms: Validation, messaging, error handling
+
+🌐 DevOps & Tools
+Deployment: Replit, Windows WSL2, Localhost
+
+Tools: Git, GitHub, VS Code, Docker (basic), Nginx (basic)
+
+UI Tools: Canva, Figma (basic), Font Awesome
+
+🎯 Soft Skills
+AI Educator for non-tech students (MBBS, BCom, etc.)
+
+Community Builder: CareerMate college initiative
+
+Effective Communicator: Tanglish + English fluency
+
+Project Presenter & LinkedIn Content Creator
+
+📬 Contact Me
+📧 Email: your@email.com
+
+💼 LinkedIn: linkedin.com/in/your-profile
+
+📱 WhatsApp: +91 XXXXXXXXXX
+
+📄 Resume: Download Resume (Optional static file link)
