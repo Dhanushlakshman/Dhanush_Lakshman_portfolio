@@ -1,7 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ExternalLink, Code, Briefcase, BarChart3, Home, Terminal } from "lucide-react";
+import { ExternalLink, Code, Briefcase, BarChart3, Terminal } from "lucide-react";
 
 export function ProjectsSection() {
   const projects = [
@@ -15,15 +15,15 @@ export function ProjectsSection() {
     {
       title: "College Event Cost Analysis",
       icon: <BarChart3 className="w-8 h-8 text-cyan-400" />,
-      description: "Streamlit-based tool analyzing department-wise event costs with Power BI, including budgeting insights and ML-based cost prediction for future events.",
-      technologies: ["Streamlit", "Power BI", "MySQL", "ML Prediction", "Flask"],
+      description: "A Streamlit-based tool that analyzes and visualizes department-wise event costs using synthetic data. Includes budgeting insights, category-wise spending charts, and predictive cost estimation using machine learning.",
+      technologies: ["Power BI", "MySQL", "Python", "Flask", "Machine Learning"],
       colors: ["cyan", "emerald", "blue", "amber", "cyan"]
     },
     {
-      title: "Real Estate Automation Bot",
-      icon: <Home className="w-8 h-8 text-emerald-400" />,
-      description: "Agentic chatbot for automating property lead generation, follow-ups via email, and PDF document retrieval — powered by LLaMA 3.2 Vision and Pinecone.",
-      technologies: ["LLaMA 3.2 Vision", "Pinecone", "Gmail API", "Automation"],
+      title: "Community Sentiment Analysis",
+      icon: <BarChart3 className="w-8 h-8 text-emerald-400" />,
+      description: "Power BI dashboard analyzing community sentiment using MySQL, Python, and Flask to predict and categorize the types of comments users post in online communities.",
+      technologies: ["Power BI", "MySQL", "Python", "Flask", "Sentiment Analysis"],
       colors: ["emerald", "blue", "cyan", "amber"]
     },
     {

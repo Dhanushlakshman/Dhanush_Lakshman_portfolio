@@ -44,11 +44,11 @@ export function EducationSection() {
                   </div>
                   <div className="flex-1">
                     <h4 className="text-xl font-semibold text-slate-100 mb-2">Bachelor of Technology</h4>
-                    <p className="text-blue-400 font-semibold mb-1">AI & Data Science</p>
+                    <p className="text-blue-400 font-semibold mb-1">Artificial Intelligence and Data Science</p>
                     <p className="text-slate-300 mb-2">Sengunthar Engineering College</p>
                     <div className="flex flex-col sm:flex-row sm:items-center sm:space-x-4 space-y-1 sm:space-y-0">
                       <span className="text-slate-400 text-sm">CGPA: 7.87</span>
-                      <span className="text-slate-400 text-sm">2025 Passout</span>
+                      <span className="text-slate-400 text-sm">Passed out: 2025</span>
                     </div>
                   </div>
                 </div>

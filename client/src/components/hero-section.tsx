@@ -33,11 +33,9 @@ export function HeroSection() {
           
           {/* Profile Image */}
           <div className="flex-shrink-0 float-animation">
-            <img 
-              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=400"
-              alt="Dhanush Lakshman - AI Developer" 
-              className="w-64 h-64 lg:w-80 lg:h-80 rounded-full object-cover border-4 border-blue-400 shadow-2xl shadow-blue-400/20"
-            />
+            <div className="w-64 h-64 lg:w-80 lg:h-80 rounded-full bg-gradient-to-br from-blue-400 to-cyan-400 border-4 border-blue-400 shadow-2xl shadow-blue-400/20 flex items-center justify-center">
+              <div className="text-6xl lg:text-7xl font-bold text-white">DL</div>
+            </div>
           </div>
           
           {/* Hero Content */}

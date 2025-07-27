@@ -44,12 +44,6 @@ export function AboutSection() {
           </div>
           
           <div className="space-y-6">
-            <img 
-              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-              alt="Data analytics and AI visualization" 
-              className="rounded-xl shadow-lg w-full h-auto"
-            />
-            
             {/* Soft Skills */}
             <Card className="bg-slate-900 border-slate-700">
               <CardContent className="p-6">

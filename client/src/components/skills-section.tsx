@@ -51,7 +51,7 @@ export function SkillsSection() {
         },
         {
           title: "Computer Networks Workshop",
-          description: "Conducted technical workshops on networking fundamentals and practical implementations."
+          description: "Conducted comprehensive workshops covering all basic networking topics, including protocols, network architecture, and practical implementations."
         }
       ],
       color: "emerald"

@@ -2,7 +2,17 @@
 
 ## Overview
 
-This is a modern full-stack portfolio website built for Dhanush Lakshman, an AI Developer and Full Stack Builder. The application showcases his projects, skills, education, and provides a contact form for potential collaborations. The site features a sleek, dark-themed design with responsive layouts and smooth animations.
+This is a modern full-stack portfolio website built for Dhanush Lakshman, an AI Developer and Full Stack Builder from Sengunthar Engineering College. The application showcases his projects, skills, education, and provides a contact form for potential collaborations. The site features a sleek, dark-themed design with responsive layouts and smooth animations.
+
+## Recent Changes
+
+- Updated education details: B.Tech in Artificial Intelligence and Data Science from Sengunthar Engineering College, CGPA 7.87, passed out 2025
+- Added internship experiences: 3-month AI Engineer internship at DigiDARA Technologies and 1-month Data Analytics internship at IDM Tech Park
+- Replaced Real Estate Automation Bot project with College Event Cost Analysis project featuring Power BI, MySQL, Python, Flask, and ML predictions
+- Added Community Sentiment Analysis project using Power BI dashboard for analyzing community comments
+- Enhanced workshop leadership section with detailed Computer Networks workshop description
+- Removed placeholder images as requested, replaced with gradient avatar with initials
+- Updated project descriptions to be more detailed and technical
 
 ## User Preferences
 
