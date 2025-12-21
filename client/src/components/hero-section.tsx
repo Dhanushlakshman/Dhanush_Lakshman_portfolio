@@ -31,17 +31,33 @@ export function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="flex flex-col lg:flex-row items-center justify-center space-y-8 lg:space-y-0 lg:space-x-16">
           
-          {/* Profile Image */}
-          <div className="flex-shrink-0 float-animation">
-            <div className="w-64 h-64 lg:w-80 lg:h-80 rounded-full bg-gradient-to-br from-blue-400 to-cyan-400 border-4 border-blue-400 shadow-2xl shadow-blue-400/20 flex items-center justify-center">
-              <div className="text-6xl lg:text-7xl font-bold text-white">DL</div>
-            </div>
-          </div>
+      
+{/* Profile Image */}
+{/* <div className="flex-shrink-0 float-animation">
+  <div className="w-64 h-64 lg:w-80 lg:h-80 rounded-full bg-gradient-to-br from-blue-400 to-cyan-400 border-4 border-blue-400 shadow-2xl shadow-blue-400/20 flex items-center justify-center overflow-hidden">
+    <img
+      src="/profile.jpg" // Change this to your image path or URL
+      alt="Dhanush Lakshman Profile"
+      className="w-full h-full object-cover rounded-full"
+    />
+  </div>
+</div> */}
+    <div className="flex-shrink-0 float-animation">
+    <div className="w-64 h-64 lg:w-80 lg:h-80 rounded-full bg-gradient-to-br from-blue-400 to-cyan-400 border-4 border-blue-400 shadow-2xl shadow-blue-400/20 flex items-center justify-center overflow-hidden">
+    <img
+      src="/profile.jpg"
+      alt="Dhanush Lakshman Profile"
+      className="w-full h-full object-cover rounded-full"
+      loading="lazy"
+    />
+    </div>
+    </div>
+
           
           {/* Hero Content */}
           <div className="flex-1 max-w-3xl">
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6">
-              <span className="text-slate-100">👋 Hi, I'm</span><br />
+              <span className="text-slate-100"> Hi, I'm</span><br />
               <span className="text-blue-400">Dhanush Lakshman</span>
             </h1>
             
@@ -54,12 +70,12 @@ export function HeroSection() {
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <Button 
+              {/* <Button 
                 size="lg"
                 className="bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 text-lg font-semibold transition-all transform hover:scale-105 shadow-lg shadow-blue-500/25"
               >
                 Let's explore how AI can work for you
-              </Button>
+              </Button> */}
               <Button 
                 variant="outline"
                 size="lg"
@@ -75,3 +91,6 @@ export function HeroSection() {
     </section>
   );
 }
+
+
+

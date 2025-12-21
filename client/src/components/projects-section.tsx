@@ -77,16 +77,16 @@ export function ProjectsSection() {
                     className="border-blue-400 text-blue-400 hover:bg-blue-400 hover:text-white transition-colors"
                   >
                     <ExternalLink className="w-4 h-4 mr-2" />
-                    Live Demo
+                   <a href="https://github.com/Dhanushlakshman?tab=repositories" className="text-blue-400 hover:underline">Live Demo</a>
                   </Button>
-                  <Button 
+                  {/* <Button 
                     variant="ghost"
                     size="sm"
                     className="text-slate-300 hover:text-slate-100 transition-colors"
                   >
                     <Code className="w-4 h-4 mr-2" />
                     View Code
-                  </Button>
+                  </Button> */}
                 </div>
               </CardContent>
             </Card>

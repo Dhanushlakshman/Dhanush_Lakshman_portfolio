@@ -75,25 +75,25 @@ export function ContactSection() {
     {
       icon: <Mail className="w-6 h-6 text-blue-400" />,
       title: "Email",
-      value: "your@email.com",
+      value: <a href="mailto:aidev.iamdhanushlakshman@gmail.com">aidev.iamdhanushlakshman@gmail.com</a>,
       color: "blue"
     },
     {
       icon: <Briefcase className="w-6 h-6 text-cyan-400" />,
       title: "LinkedIn",
-      value: "linkedin.com/in/your-profile",
+      value: <a href="https://www.linkedin.com/in/dhanush-lakshman-m-8b34ab250" target="_blank" rel="noopener noreferrer">linkedin.com/in/dhanush-lakshman-m-8b34ab250</a>,
       color: "cyan"
     },
     {
       icon: <Github className="w-6 h-6 text-emerald-400" />,
       title: "GitHub",
-      value: "github.com/your-profile",
+      value: <a href="https://github.com/Dhanushlakshman?tab=repositories" target="_blank" rel="noopener noreferrer">https://github.com/Dhanushlakshman?tab=repositories</a>,
       color: "emerald"
     },
     {
       icon: <Phone className="w-6 h-6 text-amber-400" />,
       title: "WhatsApp",
-      value: "+91 XXXXXXXXXX",
+      value: "+91 9361503705",
       color: "amber"
     }
   ];
@@ -136,10 +136,19 @@ export function ContactSection() {
             <div className="mt-8">
               <Button 
                 size="lg"
-                className="bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 font-semibold transition-all transform hover:scale-105 shadow-lg shadow-blue-500/25"
               >
-                <Download className="w-5 h-5 mr-3" />
+                <a
+                  href="/resume.pdf" // Change this to your resume path or URL
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  download
+                  // className="inline-flex items-center justify-center bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 font-semibold transition-all transform hover:scale-105 shadow-lg shadow-blue-500/25 rounded text-lg"
+                  // style={{ minWidth: "220px" }}
+                 className="inline-flex items-center "
+                >
+                  <Download className="w-5 h-5 mr-3" />
                 Download Resume
+                </a>
               </Button>
             </div>
           </div>

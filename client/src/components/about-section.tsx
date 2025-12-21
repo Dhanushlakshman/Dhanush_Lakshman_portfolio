@@ -12,7 +12,7 @@ export function AboutSection() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div className="space-y-6">
             <p className="text-lg text-slate-300 leading-relaxed">
-              I'm a passionate AI and full-stack developer, working at{" "}
+              I work as an AI Engineer, working at{" "}
               <span className="text-blue-400 font-semibold">DigiDARA Technologies</span>, where I focus on bringing automation and intelligence into real-world applications.
             </p>
             
@@ -28,14 +28,18 @@ export function AboutSection() {
             <div className="grid sm:grid-cols-2 gap-6 mt-8">
               <Card className="bg-slate-900 border-slate-700">
                 <CardContent className="p-6">
-                  <h3 className="text-xl font-semibold text-blue-400 mb-2">DigiDARA Technologies</h3>
+                  <a href="https://drive.google.com/file/d/1nnok8zDGNmZrFzS50-QC3q_2LYkn2EQ3/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">
+                    <h3 className="text-xl font-semibold text-blue-400 mb-2">DigiDARA Technologies</h3>
+                  </a>
                   <p className="text-slate-400 text-sm mb-1">AI Engineer Intern</p>
                   <p className="text-slate-500 text-sm">3 months</p>
                 </CardContent>
               </Card>
               <Card className="bg-slate-900 border-slate-700">
                 <CardContent className="p-6">
-                  <h3 className="text-xl font-semibold text-cyan-400 mb-2">IDM Tech Park</h3>
+                  <a href="https://drive.google.com/file/d/19SdlyfBiQLXPfdC_L-F_pDvkhprbl4RZ/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">
+                    <h3 className="text-xl font-semibold text-cyan-400 mb-2">IDM Tech Park</h3>
+                  </a>
                   <p className="text-slate-400 text-sm mb-1">Data Analytics Intern</p>
                   <p className="text-slate-500 text-sm">1 month</p>
                 </CardContent>
